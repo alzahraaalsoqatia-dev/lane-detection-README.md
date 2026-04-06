@@ -34,7 +34,7 @@ python detection_on_vid.py
 
 ## 📥 Input
 - Video file (e.g., `Manhattan_Trim.mp4`)
-
+Demo: [https://drive.google.com/drive/folders/1rx1pAQ6vzRM3QoMEFw4JBCNlgZkKJXs_?usp=drive_link]
 ---
 
 ## 📤 Output
