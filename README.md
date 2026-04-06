@@ -48,7 +48,7 @@ Demo: [https://drive.google.com/drive/folders/1rx1pAQ6vzRM3QoMEFw4JBCNlgZkKJXs_?
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 - Improve lane accuracy using deep learning
 - Add real-time camera input
 - Optimize performance
